@@ -40,15 +40,24 @@
   --text-heading: #F9F9F9;
 
   /* Font */
-  --font-family-leckerli-one: "Leckerli One", sans-serif;
+  --font-family-leckerli-one: "Leckerli One", cursive;
   --font-family-baloo: "Baloo 2", sans-serif;
   --font-family-open-sans: "Open Sans", sans-serif;
 
   /* Text */
-  --logo: 400 2.5rem/auto var(--font-family-leckerli-one);
-  --heading-md: 800 1.75rem/auto var(--font-family-baloo);
-  --heading-sm: 800 1.125rem/auto var(--font-family-baloo);
-  --body-md: 600 1rem/auto var(--font-family-open-sans);
-  --body-sm: 600 0.8rem/auto var(--font-family-open-sans);
-  --body-xs: 600 0.75rem/auto var(--font-family-open-sans);
+  --logo: 400 2.5rem var(--font-family-leckerli-one);
+  --heading-md: 800 1.75rem var(--font-family-baloo);
+  --heading-sm: 800 1.125rem var(--font-family-baloo);
+  --body-md: 600 1rem var(--font-family-open-sans);
+  --body-sm: 600 0.8rem var(--font-family-open-sans);
+  --body-xs: 600 0.75rem var(--font-family-open-sans);
+}
+
+body {
+  background-color: var(--shape-background);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
