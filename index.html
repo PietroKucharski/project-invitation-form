@@ -18,8 +18,8 @@
     <aside>
       <div class="aside-container">
         <header>
-          <img src="assets/images/Logo.svg" alt="" />
-          <h1>Festivite</h1>
+          <img src="assets/icons/Logo.svg" alt="" />
+          <h2>Festivite</h2>
           <p>Crie um convite digital para o seu evento</p>
         </header>
 
@@ -27,7 +27,56 @@
     </aside>
     <main>
       <div class="main-container">
-       <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime eum assumenda tenetur ratione aliquam dolorum fugiat rem eveniet magni, corrupti enim nemo magnam commodi consequatur quas exercitationem consequuntur quis debitis?</p>
+        <h1>Crie seu evento</h1>
+        <form action="">
+          <fieldset class="about-event">
+            <div class="legend-with-icon">
+              <img src="assets/icons/calendar.svg" alt="">
+              <legend>Sobre o evento</legend>
+            </div>
+            <div class="input-wrapper">
+              <label for="event-name">Título</label>
+              <input type="text" name="event-name" id="event-name" placeholder="Nome do evento">
+            </div>
+
+            <div class="grid event-information">
+              <div class="input-wrapper">
+                <label for="start-date">Início</label>
+                <input type="datetime" name="start-date" id="start-date" placeholder="DD/MM/AAAA, --:--">
+              </div>
+              <div class="input-wrapper">
+                <label for="end-date">Fim</label>
+                <input type="datetime" name="end-date" id="end-date" placeholder="DD/MM/AAAA, --:--">
+              </div>
+              <div class="switch-wrapper">
+                <label>Tipo</label>
+                <label for="event-type" class="switch-label">
+                  <div class="switch-text">
+                    <img src="assets/icons/building-2.svg" alt="">
+                    <p>Presencial</p>
+                  </div>
+                  <div class="switch-text">
+                    <img src="assets/icons/video.svg" alt="">
+                    <p>Online</p>
+                  </div>
+                </label>
+                <input type="checkbox" id="event-type" class="switch-input">
+              </div>
+              <div class="input-wrapper">
+                <label for="location">Local</label>
+                <input type="text" name="location" id="location" placeholder="Link ou endereço">
+              </div>
+
+
+            </div>
+
+            <div class="textarea-wrapper">
+              <label for="description">Descrição</label>
+              <textarea name="description" id="description" cols="30" rows="10"
+                placeholder="Escreva sobre os detalhes do evento"></textarea>
+            </div>
+          </fieldset>
+        </form>
       </div>
     </main>
   </div>
