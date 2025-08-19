@@ -10,6 +10,18 @@ textarea {
   font: var(--body-md);
 }
 
+input {
+  &[required]+.error {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    font: var(--text-sm);
+    color: var(--semantic-error);
+    margin-top: 0.25rem;
+  }
+
+}
+
 label {
   display: block;
   font: var(--body-sm);
@@ -30,5 +42,34 @@ label {
 
   & .input-wrapper:nth-child(1) {
     grid-column: span 2;
+  }
+
+  & .input-wrapper .error {
+    display: none;
+  }
+
+  /* Mostra só se o campo estiver inválido */
+  & input:required:invalid~.error {
+    display: none;
+    color: var(--danger);
+    font: var(--body-xs);
+    margin-top: 0.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  /* Garante que ao ficar válido a mensagem some */
+  &input:required:valid~.error {
+    display: none;
+  }
+
+  & input:required:invalid {
+    border: 1px solid var(--danger);
+    outline: none;
+  }
+
+  & input:required:valid {
+    border: 1px solid var(--input-stroke);
   }
 }
