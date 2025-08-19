@@ -49,7 +49,7 @@
   --heading-md: 800 1.75rem var(--font-family-baloo);
   --heading-sm: 800 1.125rem var(--font-family-baloo);
   --body-md: 400 1rem var(--font-family-open-sans);
-  --body-sm: 600 0.8rem var(--font-family-open-sans);
+  --body-sm: 600 0.9rem var(--font-family-open-sans);
   --body-xs: 600 0.75rem var(--font-family-open-sans);
 }
 

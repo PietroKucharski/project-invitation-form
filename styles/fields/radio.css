@@ -1,0 +1,67 @@
+.radio-wrapper.main-color {
+  grid-template-columns: repeat(auto-fit, minmax(2.3rem, auto));
+  gap: 2.5rem;
+  justify-content: start;
+  margin-top: 1rem;
+  margin-bottom: 1.75rem;
+
+  & .main-color {
+    border-radius: 50%;
+    width: fit-content;
+
+    & input[type="radio"] {
+      display: none;
+    }
+
+    & label {
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      border: 6px solid var(--input-stroke);
+      margin: 0;
+      cursor: pointer;
+      transition: 0.3s;
+      background-color: red;
+    }
+
+    & input {
+      cursor: pointer;
+    }
+
+    &:has(input[type="radio"]:checked) {
+      border: 2px solid var(--brand-light);
+    }
+  }
+
+}
+
+.radio-wrapper.event-theme {
+  grid-template-columns: repeat(4, minmax(2.3rem, auto));
+  gap: 0.5rem;
+
+  & div.radio-inner.event-theme {
+    display: flex;
+    flex-direction: column;
+    padding: 0.25rem 0.25rem 0.5rem 0.25rem;
+    border: 1px solid var(--input-stroke);
+    background-color: var(--shape-button);
+    border-radius: 0.5rem;
+
+    & label {
+      margin-bottom: 0;
+      text-align: center;
+      margin-block: 0.5rem;
+      cursor: pointer;
+    }
+
+    &:has(input[type="radio"]:checked) {
+      border: 2px solid var(--brand-light);
+    }
+  }
+
+  & input[type="radio"] {
+    display: none;
+  }
+
+
+}

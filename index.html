@@ -38,7 +38,6 @@
               <label for="event-name">Título</label>
               <input type="text" name="event-name" id="event-name" placeholder="Nome do evento">
             </div>
-
             <div class="grid event-information">
               <div class="input-wrapper">
                 <label for="start-date">Início</label>
@@ -66,14 +65,151 @@
                 <label for="location">Local</label>
                 <input type="text" name="location" id="location" placeholder="Link ou endereço">
               </div>
-
-
             </div>
-
             <div class="textarea-wrapper">
               <label for="description">Descrição</label>
               <textarea name="description" id="description" cols="30" rows="10"
                 placeholder="Escreva sobre os detalhes do evento"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="customization">
+            <div class="legend-with-icon">
+              <img src="assets/icons/paintbrush-vertical.svg" alt="">
+              <legend>Sobre o evento</legend>
+            </div>
+            <div class="input-wrapper">
+              <label>Cor principal</label>
+              <div class="radio-wrapper main-color grid">
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="brand-light" value="brand-light">
+                  <label for="brand-light" style="background-color: var(--brand-light);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="navy" value="navy">
+                  <label for="navy" style="background-color: var(--navy);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="purple" value="purple">
+                  <label for="purple" style="background-color: var(--purple);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="fuschia" value="fuschia">
+                  <label for="fuschia" style="background-color: var(--fuschia);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="pink" value="pink">
+                  <label for="pink" style="background-color: var(--pink);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="danger" value="danger">
+                  <label for="danger" style="background-color: var(--danger);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="orange" value="orange">
+                  <label for="orange" style="background-color: var(--orange);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="yellow" value="yellow">
+                  <label for="yellow" style="background-color: var(--yellow);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="lime" value="lime">
+                  <label for="lime" style="background-color: var(--lime);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="green" value="green">
+                  <label for="green" style="background-color: var(--green);"></label>
+                </div>
+                <div class="radio-inner main-color">
+                  <input type="radio" name="color" id="cyan" value="cyan">
+                  <label for="cyan" style="background-color: var(--cyan);"></label>
+                </div>
+              </div>
+            </div>
+            <div class="input-wrapper">
+              <label>Tema do evento</label>
+
+              <div class="radio-wrapper event-theme grid">
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Birthday.png" alt="" class="radio-image">
+                  <input type="radio" name="theme" id="birthday" value="birthday">
+                  <label for="birthday">Aniversário</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Childrens.png" alt="">
+                  <input type="radio" name="theme" id="childrens" value="childrens">
+                  <label for="childrens">Infantil</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Graduation.png" alt="">
+                  <input type="radio" name="theme" id="graduation" value="graduation">
+                  <label for="graduation">Formatura</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Wedding.png" alt="">
+                  <input type="radio" name="theme" id="wedding" value="wedding">
+                  <label for="wedding">Casamento</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Baby Shower.png" alt="">
+                  <input type="radio" name="theme" id="baby-shower" value="baby-shower">
+                  <label for="baby-shower">Chá de bebê</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Bridal Shower.png" alt="">
+                  <input type="radio" name="theme" id="bridal-shower" value="bridal-shower">
+                  <label for="bridal-shower">Chá de panela</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Carnival.png" alt="">
+                  <input type="radio" name="theme" id="carnival" value="carnival">
+                  <label for="carnival">Carnaval</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Easter.png" alt="">
+                  <input type="radio" name="theme" id="easter" value="easter">
+                  <label for="easter">Páscoa</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Saint John.png" alt="">
+                  <input type="radio" name="theme" id="saint-jhon" value="saint-jhon">
+                  <label for="saint-jhon">São João</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Halloween.png" alt="">
+                  <input type="radio" name="theme" id="halloween" value="halloween">
+                  <label for="halloween">Halloween</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Christmas.png" alt="">
+                  <input type="radio" name="theme" id="christmas" value="christmas">
+                  <label for="christmas">Natal</label>
+                </div>
+                <div class="radio-inner event-theme">
+                  <img src="assets/images/Other.png" alt="">
+                  <input type="radio" name="theme" id="other" value="other">
+                  <label for="other">Outro</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="bottom-inputs">
+              <div class="switch-wrapper">
+                <label>Estilo</label>
+                <div class="switch-slider">
+                  <input type="checkbox" name="style" id="style-color" value="style-color">
+                  <label for="style-color"></label>
+                </div>
+              </div>
+              <div class="input-wrapper">
+                <label>Foto de capa</label>
+                <div class="droparea-wrapper">
+                  <div class="drop-zone">
+                    <input type="file" name="" id="">
+                  </div>
+                </div>
+              </div>
             </div>
           </fieldset>
         </form>

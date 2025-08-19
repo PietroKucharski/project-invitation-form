@@ -17,7 +17,7 @@ main {
     flex-direction: column;
   }
 
-  h1 {
+  & h1 {
     font: var(--heading-md);
     color: var(--text-heading);
   }

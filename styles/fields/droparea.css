@@ -1,0 +1,27 @@
+.drop-zone {
+  display: flex;
+
+  & input[type="file"] {
+    all: unset;
+    font: var(--body-md);
+    width: 100%;
+  }
+
+  & input[type="file"] {
+    color: var(--input-placeholder);
+  }
+
+  & input[type="file"]::file-selector-button {
+    background: var(--shape-button) url(../../assets/icons/upload.svg) no-repeat 0.75rem center;
+    background-size: 1rem;
+    font: var(--body-sm);
+    color: var(--text-heading);
+    border: none;
+    padding: 0.5rem 1rem 0.5rem 2.2rem;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    min-width: 7.4rem;
+    margin-right: .75rem;
+  }
+}

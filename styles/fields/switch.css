@@ -2,8 +2,7 @@
   display: flex;
   flex-direction: column;
   position: relative;
-  justify-content: end;
-
+  
   & input {
     height: 3rem;
   }
@@ -47,37 +46,53 @@
   }
 }
 
-/* .switch-wrapper {
-  display: grid;
-  grid-template-columns: repeat(1, 1fr);
-  width: 100%;
-  align-items: end;
-  justify-content: end;
-}
-
-.switch-input {
-  display: none;
-}
-
-.presencial {
+.switch-slider {
   display: flex;
   align-items: center;
-  gap: .5rem;
-  border-radius: .25rem;
-  padding: 1.125rem;
-  height: 2rem;
-  width: 8rem;
-  background-color: red;
-}
+  gap: .75rem;
+  & input[type="checkbox"] {
+    appearance: none;
+    width: 4rem;
+    height: 2rem;
+    position: relative;
+    border-radius: 999px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.6s;
+  }
 
-.switch-label {
-  background-color: var(--input-base);
-  width: 100%;
-  gap: .25rem;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
-  height: 3rem;
-  margin: 0;
-} */
+  & input[type="checkbox"]:before {
+    content: "";
+    position: absolute;
+    width: 1.5rem;
+    height: 1.6rem;
+    background-color: var(--input-stroke);
+    border-radius: 50%;
+    left: .21rem;
+    bottom: .10rem;
+    transition: 0.6s;
+  }
+
+  & input[type="checkbox"]:checked {
+    background-color: var(--brand-light);
+  }
+
+  & input[type="checkbox"]:checked:before {
+    background-color: white;
+    left: 2.1rem;
+  }
+
+  & label {
+    margin-bottom: 0;
+  }
+
+  & label::after {
+    content: "Escuro";
+    font: var(--body-sm);
+    color: var(--text-heading);
+  }
+
+  &:has(input[type="checkbox"]:checked) label::after {
+    content: "Claro";
+  }
+}

@@ -18,7 +18,7 @@ label {
 }
 
 .event-information {
-  grid-template-columns: repeat(auto-fit, minmax(16.3rem, 28.3rem));
+  grid-template-columns: repeat(auto-fit, minmax(16.3rem, 27.9rem));
   gap: 1rem;
 }
 
