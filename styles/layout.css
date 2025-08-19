@@ -33,19 +33,19 @@ aside {
   & .aside-container {
     padding: 2rem;
 
-    img {
+    & img {
       width: 2.8rem;
       height: 3rem;
       margin-bottom: 1rem;
     }
 
-    h2 {
+    & h2 {
       font: var(--logo);
       color: var(--pink);
       margin-bottom: 0.25rem;
     }
 
-    p {
+    & p {
       font: var(--body-md);
       color: var(--text-body);
     }

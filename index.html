@@ -18,7 +18,7 @@
     <aside>
       <div class="aside-container">
         <header>
-          <img src="assets/icons/Logo.svg" alt="" />
+          <img src="assets/icons/Logo.svg" alt="Logo da página" />
           <h2>Festivite</h2>
           <p>Crie um convite digital para o seu evento</p>
         </header>
@@ -28,10 +28,10 @@
     <main>
       <div class="main-container">
         <h1>Crie seu evento</h1>
-        <form action="">
+        <form action="" method="post" enctype="multipart/form-data">
           <fieldset class="about-event">
             <div class="legend-with-icon">
-              <img src="assets/icons/calendar.svg" alt="">
+              <img src="assets/icons/calendar.svg" alt="Ícone de calendário">
               <legend>Sobre o evento</legend>
             </div>
             <div class="input-wrapper">
@@ -51,15 +51,23 @@
                 <label>Tipo</label>
                 <label for="event-type" class="switch-label">
                   <div class="switch-text">
-                    <img src="assets/icons/building-2.svg" alt="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="17" height="16" viewBox="0 0 17 16" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M5.83325 1.8335C5.61224 1.8335 5.40028 1.92129 5.244 2.07757C5.08772 2.23385 4.99992 2.44582 4.99992 2.66683V14.1668H11.9999V2.66683C11.9999 2.44582 11.9121 2.23385 11.7558 2.07757C11.5996 1.92129 11.3876 1.8335 11.1666 1.8335H5.83325ZM12.9999 5.50016V2.66683C12.9999 2.1806 12.8068 1.71428 12.4629 1.37047C12.1191 1.02665 11.6528 0.833496 11.1666 0.833496H5.83325C5.34702 0.833496 4.88071 1.02665 4.53689 1.37047C4.19307 1.71428 3.99992 2.1806 3.99992 2.66683V7.50016H3.16659C2.68035 7.50016 2.21404 7.69332 1.87022 8.03713C1.52641 8.38095 1.33325 8.84727 1.33325 9.3335V13.3335C1.33325 13.8197 1.52641 14.286 1.87022 14.6299C2.21404 14.9737 2.68035 15.1668 3.16659 15.1668H13.8333C14.3195 15.1668 14.7858 14.9737 15.1296 14.6299C15.4734 14.286 15.6666 13.8197 15.6666 13.3335V7.3335C15.6666 6.84726 15.4734 6.38095 15.1296 6.03713C14.7858 5.69332 14.3195 5.50016 13.8333 5.50016H12.9999ZM12.9999 6.50016V14.1668H13.8333C14.0543 14.1668 14.2662 14.079 14.4225 13.9228C14.5788 13.7665 14.6666 13.5545 14.6666 13.3335V7.3335C14.6666 7.11248 14.5788 6.90052 14.4225 6.74424C14.2662 6.58796 14.0543 6.50016 13.8333 6.50016H12.9999ZM3.99992 8.50016H3.16659C2.94557 8.50016 2.73361 8.58796 2.57733 8.74424C2.42105 8.90052 2.33325 9.11248 2.33325 9.3335V13.3335C2.33325 13.5545 2.42105 13.7665 2.57733 13.9228C2.73361 14.079 2.94557 14.1668 3.16659 14.1668H3.99992V8.50016ZM6.66658 4.00016C6.66658 3.72402 6.89044 3.50016 7.16658 3.50016H9.83325C10.1094 3.50016 10.3333 3.72402 10.3333 4.00016C10.3333 4.2763 10.1094 4.50016 9.83325 4.50016H7.16658C6.89044 4.50016 6.66658 4.2763 6.66658 4.00016ZM6.66658 6.66683C6.66658 6.39069 6.89044 6.16683 7.16658 6.16683H9.83325C10.1094 6.16683 10.3333 6.39069 10.3333 6.66683C10.3333 6.94297 10.1094 7.16683 9.83325 7.16683H7.16658C6.89044 7.16683 6.66658 6.94297 6.66658 6.66683ZM6.66658 9.3335C6.66658 9.05735 6.89044 8.8335 7.16658 8.8335H9.83325C10.1094 8.8335 10.3333 9.05735 10.3333 9.3335C10.3333 9.60964 10.1094 9.8335 9.83325 9.8335H7.16658C6.89044 9.8335 6.66658 9.60964 6.66658 9.3335ZM6.66658 12.0002C6.66658 11.724 6.89044 11.5002 7.16658 11.5002H9.83325C10.1094 11.5002 10.3333 11.724 10.3333 12.0002C10.3333 12.2763 10.1094 12.5002 9.83325 12.5002H7.16658C6.89044 12.5002 6.66658 12.2763 6.66658 12.0002Z"
+                        fill="#869198" />
+                    </svg>
                     <p>Presencial</p>
                   </div>
                   <div class="switch-text">
-                    <img src="assets/icons/video.svg" alt="">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                      <path fill-rule="evenodd" clip-rule="evenodd"
+                        d="M2.66659 4.5C2.20635 4.5 1.83325 4.8731 1.83325 5.33333V10.6667C1.83325 11.1269 2.20635 11.5 2.66659 11.5H9.33325C9.79349 11.5 10.1666 11.1269 10.1666 10.6667V8.6735C10.1665 8.66864 10.1665 8.66378 10.1666 8.65892V7.00949C10.1665 7.00347 10.1665 6.99746 10.1666 6.99145V5.33333C10.1666 4.8731 9.79349 4.5 9.33325 4.5H2.66659ZM11.1666 6.12939V5.33333C11.1666 4.32081 10.3458 3.5 9.33325 3.5H2.66659C1.65406 3.5 0.833252 4.32081 0.833252 5.33333V10.6667C0.833252 11.6792 1.65406 12.5 2.66659 12.5H9.33325C10.3458 12.5 11.1666 11.6792 11.1666 10.6667V9.60093L13.8716 11.4043C13.9971 11.4878 14.1429 11.5357 14.2934 11.5429C14.444 11.5501 14.5937 11.5163 14.7266 11.4452C14.8595 11.374 14.9706 11.2682 15.0481 11.1389C15.1255 11.0096 15.1665 10.8617 15.1666 10.7109V5.24681C15.1666 5.24677 15.1666 5.24686 15.1666 5.24681C15.1666 5.10024 15.128 4.9561 15.0545 4.82923C14.9811 4.70231 14.8755 4.59702 14.7484 4.52398C14.6212 4.45094 14.477 4.41274 14.3304 4.41324C14.1838 4.41374 14.0399 4.45291 13.9133 4.52681L11.1666 6.12939ZM11.1666 7.28715V8.39908L14.1666 10.3991V5.53677L11.1666 7.28715Z"
+                        fill="#869198" />
+                    </svg>
                     <p>Online</p>
                   </div>
                 </label>
-                <input type="checkbox" id="event-type" class="switch-input">
+                <input type="checkbox" name="event-type" id="event-type" class="switch-input">
               </div>
               <div class="input-wrapper">
                 <label for="location">Local</label>
@@ -75,7 +83,7 @@
 
           <fieldset class="customization">
             <div class="legend-with-icon">
-              <img src="assets/icons/paintbrush-vertical.svg" alt="">
+              <img src="assets/icons/paintbrush-vertical.svg" alt="Ícone de pincel">
               <legend>Sobre o evento</legend>
             </div>
             <div class="input-wrapper">
@@ -132,62 +140,62 @@
 
               <div class="radio-wrapper event-theme grid">
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Birthday.png" alt="" class="radio-image">
+                  <img src="assets/images/Birthday.png" alt="Imagem de um bolo uma festa de aniversário" class="radio-image">
                   <input type="radio" name="theme" id="birthday" value="birthday">
                   <label for="birthday">Aniversário</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Childrens.png" alt="">
+                  <img src="assets/images/Childrens.png" alt="Imagem de doces e coisas de festa de aniversário">
                   <input type="radio" name="theme" id="childrens" value="childrens">
                   <label for="childrens">Infantil</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Graduation.png" alt="">
+                  <img src="assets/images/Graduation.png" alt="Imagem de um chapéu de formatura">
                   <input type="radio" name="theme" id="graduation" value="graduation">
                   <label for="graduation">Formatura</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Wedding.png" alt="">
+                  <img src="assets/images/Wedding.png" alt="Imagem de duas alianças de casamento">
                   <input type="radio" name="theme" id="wedding" value="wedding">
                   <label for="wedding">Casamento</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Baby Shower.png" alt="">
+                  <img src="assets/images/Baby Shower.png" alt="Imagem de uma flor e um lenço umedecido">
                   <input type="radio" name="theme" id="baby-shower" value="baby-shower">
                   <label for="baby-shower">Chá de bebê</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Bridal Shower.png" alt="">
+                  <img src="assets/images/Bridal Shower.png" alt="Imagem de uma cozinha">
                   <input type="radio" name="theme" id="bridal-shower" value="bridal-shower">
                   <label for="bridal-shower">Chá de panela</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Carnival.png" alt="">
+                  <img src="assets/images/Carnival.png" alt="Imagem de enfeites de carnaval">
                   <input type="radio" name="theme" id="carnival" value="carnival">
                   <label for="carnival">Carnaval</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Easter.png" alt="">
+                  <img src="assets/images/Easter.png" alt="Imagem de um ovo com uma cara feliz">
                   <input type="radio" name="theme" id="easter" value="easter">
                   <label for="easter">Páscoa</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Saint John.png" alt="">
+                  <img src="assets/images/Saint John.png" alt="Imagem de bandeirinhas de são joão">
                   <input type="radio" name="theme" id="saint-jhon" value="saint-jhon">
                   <label for="saint-jhon">São João</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Halloween.png" alt="">
+                  <img src="assets/images/Halloween.png" alt="Imagem de três abóboras de halloween com cara assustadora">
                   <input type="radio" name="theme" id="halloween" value="halloween">
                   <label for="halloween">Halloween</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Christmas.png" alt="">
+                  <img src="assets/images/Christmas.png" alt="Imagem de presentes de natal">
                   <input type="radio" name="theme" id="christmas" value="christmas">
                   <label for="christmas">Natal</label>
                 </div>
                 <div class="radio-inner event-theme">
-                  <img src="assets/images/Other.png" alt="">
+                  <img src="assets/images/Other.png" alt="Imagem de pessoas brindando">
                   <input type="radio" name="theme" id="other" value="other">
                   <label for="other">Outro</label>
                 </div>
@@ -206,12 +214,61 @@
                 <label>Foto de capa</label>
                 <div class="droparea-wrapper">
                   <div class="drop-zone">
-                    <input type="file" name="" id="">
+                    <input type="file" name="cover-photo" id="cover-photo">
                   </div>
                 </div>
               </div>
             </div>
           </fieldset>
+
+          <fieldset>
+            <div class="legend-with-icon">
+              <img src="assets/icons/contact.svg" alt="Ícone de um quadrado com um bonequinho dentro">
+              <legend>Dados para contato</legend>
+            </div>
+            <div class="contact-information">
+              <div class="input-wrapper">
+                <label for="nome">Nome</label>
+                <input type="text" id="nome" name="nome" placeholder="Nome completo" required>
+              </div>
+              <div class="input-wrapper">
+                <label for="">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+              </div>
+              <div class="input-wrapper">
+                <label for="">Telefone</label>
+                <input type="tel" id="telefone" name="telefone" placeholder="(99) 99999-9999" required>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="terms-wrapper checkbox-wrapper">
+            <div class="input-wrapper">
+              <input type="checkbox" name="termos" id="termos">
+              <label for="terms">
+                Li e concordo com os <a href="">Termos e Condições</a> e com a <a href="">Política de Privacidade</a>
+              </label>
+            </div>
+            <div class="input-wrapper">
+              <input type="checkbox" name="notificacoes" id="notificacoes">
+              <label for="notificacoes">Aceito receber atualizações e promoções por e-mail</label>
+            </div>
+            <div class="input-wrapper">
+              <input type="checkbox" name="notificacoes" id="notificacoes">
+              <label for="notificacoes">Aceito receber atualizações e promoções por SMS</label>
+            </div>
+          </div>
+
+          <div class="actions-wrapper">
+            <button type="submit">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M1.71284 4.21284C2.14261 3.78307 2.7255 3.54163 3.33329 3.54163H16.6666C17.2744 3.54163 17.8573 3.78307 18.2871 4.21284C18.7168 4.64261 18.9583 5.2255 18.9583 5.83329V7.49996C18.9583 7.84514 18.6785 8.12496 18.3333 8.12496C17.836 8.12496 17.3591 8.3225 17.0075 8.67413C16.6558 9.02576 16.4583 9.50268 16.4583 9.99996C16.4583 10.4972 16.6558 10.9742 17.0075 11.3258C17.3591 11.6774 17.836 11.875 18.3333 11.875C18.6785 11.875 18.9583 12.1548 18.9583 12.5V14.1666C18.9583 14.7744 18.7168 15.3573 18.2871 15.7871C17.8573 16.2168 17.2744 16.4583 16.6666 16.4583H3.33329C2.7255 16.4583 2.14261 16.2168 1.71284 15.7871C1.28307 15.3573 1.04163 14.7744 1.04163 14.1666V12.5C1.04163 12.1548 1.32145 11.875 1.66663 11.875C2.16391 11.875 2.64082 11.6774 2.99245 11.3258C3.34408 10.9742 3.54163 10.4972 3.54163 9.99996C3.54163 9.50268 3.34408 9.02576 2.99245 8.67413C2.64082 8.3225 2.16391 8.12496 1.66663 8.12496C1.32145 8.12496 1.04163 7.84514 1.04163 7.49996V5.83329C1.04163 5.2255 1.28307 4.64261 1.71284 4.21284ZM11.4583 15.2083V14.1666C11.4583 13.8214 11.1785 13.5416 10.8333 13.5416C10.4881 13.5416 10.2083 13.8214 10.2083 14.1666V15.2083H3.33329C3.05703 15.2083 2.79207 15.0985 2.59672 14.9032C2.40137 14.7078 2.29163 14.4429 2.29163 14.1666V13.0618C2.88753 12.9402 3.43985 12.6462 3.87633 12.2097C4.46239 11.6236 4.79163 10.8288 4.79163 9.99996C4.79163 9.17116 4.46239 8.3763 3.87633 7.79025C3.43985 7.35376 2.88753 7.05973 2.29163 6.93808V5.83329C2.29163 5.55703 2.40137 5.29207 2.59672 5.09672C2.79207 4.90137 3.05703 4.79163 3.33329 4.79163H10.2083V5.83329C10.2083 6.17847 10.4881 6.45829 10.8333 6.45829C11.1785 6.45829 11.4583 6.17847 11.4583 5.83329V4.79163H16.6666C16.9429 4.79163 17.2078 4.90137 17.4032 5.09672C17.5985 5.29207 17.7083 5.55703 17.7083 5.83329V6.93808C17.1124 7.05973 16.5601 7.35376 16.1236 7.79025C15.5375 8.3763 15.2083 9.17116 15.2083 9.99996C15.2083 10.8288 15.5375 11.6236 16.1236 12.2097C16.5601 12.6462 17.1124 12.9402 17.7083 13.0618V14.1666C17.7083 14.4429 17.5985 14.7078 17.4032 14.9032C17.2078 15.0985 16.9429 15.2083 16.6666 15.2083H11.4583ZM10.8333 8.54163C11.1785 8.54163 11.4583 8.82145 11.4583 9.16663V10.8333C11.4583 11.1785 11.1785 11.4583 10.8333 11.4583C10.4881 11.4583 10.2083 11.1785 10.2083 10.8333V9.16663C10.2083 8.82145 10.4881 8.54163 10.8333 8.54163Z"
+                  fill="white" />
+              </svg>
+              Gerar convite
+            </button>
+          </div>
         </form>
       </div>
     </main>
